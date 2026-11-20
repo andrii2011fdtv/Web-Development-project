@@ -1,0 +1,192 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Colors for the website and basic box variables */
+:root{
+    --main_color:#172820;
+    --deep_navy:#183149;
+    --terracotta:#A85B3D;
+    --white:#FFFFFF;
+    --black:#000000;
+    --border_color:#DEE3DF;
+
+    --corner_radius: 1.5rem;
+    --all_box_border: 1px solid var(--border_color);
+}
+
+body{
+    font-family: "DM Sans", Helvetica, sans-serif;
+    font-size: 1rem;
+}
+
+/* Header Styles including navigation */
+.header{
+    width: 92%;
+    margin: 1.5rem auto 0.75rem;
+    padding: 1.25rem 2rem;
+    background-color: var(--white);
+    border: var(--all_box_border);
+    border-radius: var(--corner_radius);
+    overflow: auto;
+    max-width: 75rem;
+}
+
+.nosignal{
+    float: left;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+/*Header links*/
+.header a{
+    color: var(--black);
+    text-decoration: none;
+}
+
+.header a:visited{
+    color: var(--black);
+}
+
+.header a:hover{
+    color: var(--terracotta);
+}
+
+.header a:active{
+    color: var(--main_color);
+}
+.navigation{
+    float: right;
+    margin-top: 0.3rem;
+}
+
+.navigation ul{
+    list-style-type: none;
+}
+
+.navigation li{
+    float: left;
+    margin-left: 1.5rem;
+    
+}
+
+.hero{
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto 0.5rem;;
+    border: var(--all_box_border);
+    border-radius: var(--corner_radius);
+    overflow: hidden;
+    position: relative;
+}
+.hero img{
+    width: 100%;
+    height: auto;
+    display: block;
+
+}.hero_text{
+    position: absolute;
+    top: 40%;
+    left: 5%;
+    text-align: left;
+    color: var(--white);
+}
+
+.hero_text h1{
+    font-size: 3rem;
+    line-height: 1.15;
+    margin-bottom: 1rem;
+}
+
+.hero_text p{
+    font-size: 1.125rem;
+    margin-bottom: 1rem;
+}
+
+.hero_button{
+    display: inline-block;
+    padding: 0.9rem 1.5rem;
+    background-color: var(--white);
+    color: var(--main_color);
+    border-radius: var(--corner_radius);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.hero_button:hover{
+    background-color: var(--terracotta);
+    color: var(--white);
+}
+
+.NoWifi{
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto;
+    padding: 0.5rem 1rem;
+    text-align: center;
+}
+.NoWifi h2{
+    font-family: "Instrument Serif", Georgia, serif;
+    font-size: 1.8rem;
+    font-style:italic;
+    font-weight: 400;
+    line-height: 1.5;
+    color: var(--black);
+    margin: 1rem 0 1.5rem 0;
+    letter-spacing: 0.05em;
+}
+
+.features{
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto 4rem;
+    overflow: auto;
+}
+
+.card{
+    float: left;
+    width: 31.33%;
+    margin-right: 3%;
+    border-radius: var(--corner_radius);
+    overflow: hidden;
+    position: relative;
+}
+
+.card img{
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+}
+
+.card:last-child{
+    margin-right: 0;
+}
+
+.card h3{
+    position: absolute;
+    top: 20%;
+    left: 7%;
+    color: var(--white);
+    font-family: "DM Sans", sans-serif;
+    font-size: 1.8rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.back_to_top{
+    display: table;
+    margin: 2rem auto;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--main_color);
+    color: var(--white);
+    border-radius: var(--corner_radius);
+    text-decoration: none;
+    font-weight: 600;
+}
+
+.back_to_top:hover{
+    background-color: var(--terracotta);
+    color: var(--white);
+}

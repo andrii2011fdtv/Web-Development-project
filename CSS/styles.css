@@ -12,6 +12,7 @@
     --white:#FFFFFF;
     --black:#000000;
     --border_color:#DEE3DF;
+    --background:#F3EDE4;
 
     --corner_radius: 1.5rem;
     --all_box_border: 1px solid var(--border_color);
@@ -39,6 +40,7 @@ body{
     font-size: 1.5rem;
     font-weight: 700;
 }
+
 /*Header links*/
 .header a{
     color: var(--black);
@@ -71,6 +73,7 @@ body{
     
 }
 
+/* Hero section styles */
 .hero{
     width: 92%;
     max-width: 75rem;
@@ -119,6 +122,7 @@ body{
     color: var(--white);
 }
 
+/* Middle screenphrase styles */
 .NoWifi{
     width: 92%;
     max-width: 75rem;
@@ -137,6 +141,7 @@ body{
     letter-spacing: 0.05em;
 }
 
+/* 3 cards styles */
 .features{
     width: 92%;
     max-width: 75rem;
@@ -146,8 +151,8 @@ body{
 
 .card{
     float: left;
-    width: 31.33%;
-    margin-right: 3%;
+    width: 32%;
+    margin-right: 2%;
     border-radius: var(--corner_radius);
     overflow: hidden;
     position: relative;
@@ -175,6 +180,7 @@ body{
     line-height: 1.1;
 }
 
+/* Back to top button styles */
 .back_to_top{
     display: table;
     margin: 2rem auto;
@@ -187,6 +193,219 @@ body{
 }
 
 .back_to_top:hover{
+    background-color: var(--terracotta);
+    color: var(--white);
+}
+
+/* Second page Product*/
+/* Notebook cards styles */
+.notebook_card{
+    height: 40rem;
+}
+
+.notebook_card img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.cards_text{
+    position: absolute;
+    top: 5%;
+    left: 8%;
+    width: 84%;
+    color: var(--white);
+}
+
+.cards_text h2{
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.cards_text p{
+    font-size: 1rem;
+}
+
+/* Middle card styles */
+.middle_card{
+    background-color: var(--background);
+    padding: 1.25rem;
+    color: var(--main_color);
+}
+
+.middle_card h2{
+    font-size: 2rem;
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+}
+
+.middle_card img{
+    display: block;
+    width: 100%;
+    height: 12rem;
+    object-fit: cover;
+    border-radius: var(--corner_radius);
+}
+.middle_card p{
+    font-size: 1rem;
+}
+
+.middle_text{
+    margin-bottom: 1rem;
+}
+
+.middle_text h3{
+    position: static;
+    width: auto;
+    color: var(--main_color);
+    font-size: 1.125rem;
+    margin-top: 0.5rem;
+}
+
+.middle_text p{
+    font-size: 0.9rem;
+    line-height: 1.3;
+}
+
+/* Buy Now button styles */
+.buy_now{
+    position: absolute;
+    bottom: 5%;
+    right: 8%;
+}
+
+/*Extras section styles */
+.extras_heading{
+    width: 92%;
+    max-width: 75rem;
+    margin: 2rem auto;
+    text-align: center;
+    color: var(--main_color);
+}
+
+.extras_heading h2{
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 0.75rem;
+}
+
+.extras_heading p{
+    font-size: 1rem;
+}
+
+/*Two accessories container*/
+.extras_products{
+    width: 84%;
+    max-width: 65rem;
+    margin: 0 auto 1.5rem;
+    overflow: auto;
+}
+
+/*Accessories cards styles*/
+.extras_card{
+    float: left;
+    width: 49%;
+    margin-right: 2%;
+    position: relative;
+    border-radius: var(--corner_radius);
+    overflow: hidden;
+}
+
+.extras_card:last-child{
+    margin-right: 0;
+}
+
+.extras_card img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/*Accessories text styles*/
+.extras_text{
+    position: absolute;
+    top: 15%;
+    left: 6%;
+    color: var(--white);
+}
+
+.extras_text h2{
+    font-size: 1.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+/*Purchase buttons styles*/
+.purchase_button{
+    position: absolute;
+    bottom: 5%;
+    right: 6%;
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--white);
+    color: var(--main_color);
+    border-radius: var(--corner_radius);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.purchase_button:hover{
+    background-color: var(--terracotta);
+    color: var(--white);
+}
+
+/*Wide beanie banner styles*/
+.extras_banner{
+    width: 92%;
+    max-width: 75rem;
+    margin: 0 auto 2rem;
+    position: relative;
+    border-radius: var(--corner_radius);
+    overflow: hidden;
+}
+
+.extras_banner img{
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/*Banner text styles*/
+.banner_text{
+    position: absolute;
+    top: 30%;
+    left: 5%;
+    width: 32%;
+    color: var(--white);
+}
+
+.banner_text h2{
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 1rem;
+}
+
+.banner_text p{
+    margin-bottom: 1rem;
+}
+
+/*Banner button styles*/
+.banner_button{
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--white);
+    color: var(--main_color);
+    border-radius: var(--corner_radius);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.banner_button:hover{
     background-color: var(--terracotta);
     color: var(--white);
 }

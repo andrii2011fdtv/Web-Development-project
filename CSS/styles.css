@@ -77,18 +77,21 @@ body{
 .hero{
     width: 92%;
     max-width: 75rem;
-    margin: 0 auto 0.5rem;;
+    margin: 0 auto 0.5rem;
     border: var(--all_box_border);
     border-radius: var(--corner_radius);
     overflow: hidden;
     position: relative;
 }
+
 .hero img{
     width: 100%;
     height: auto;
     display: block;
 
-}.hero_text{
+}
+
+.hero_text{
     position: absolute;
     top: 40%;
     left: 5%;
@@ -177,7 +180,7 @@ body{
     font-family: "DM Sans", sans-serif;
     font-size: 1.8rem;
     font-weight: 700;
-    line-height: 1.1;
+    line-height: 1.2;
 }
 
 /* Back to top button styles */
@@ -277,6 +280,66 @@ body{
     right: 8%;
 }
 
+/* Notebook comparison table styles */
+.comparison{
+    width: 84%;
+    max-width: 65rem;
+    margin: 3rem auto;
+    color: var(--main_color);
+    text-align: center;
+}
+
+.comparison h2{
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+.comparison p{
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.comparison_table{
+    width: 100%;
+    background-color: var(--background);
+    border-collapse: collapse;
+    border-radius: var(--corner_radius);
+    overflow: hidden;
+    font-size: 1rem;
+}
+
+.comparison_table th,
+.comparison_table td{
+    padding: 1.25rem 1rem;
+    border: var(--all_box_border);
+    vertical-align: middle;
+}
+
+.comparison_table th{
+    text-align: left;
+    font-weight: 700;
+}
+
+.comparison_table td{
+    text-align: center;
+}
+
+.comparison_table .table_title{
+    background-color: var(--main_color);
+    color: var(--background);
+    text-align: center;
+    font-size: 1.5rem;
+}
+
+.comparison_table .table_heading th{
+    text-align: center;
+}
+
+.comparison_table .table_heading th:first-child{
+    text-align: left;
+}
+
 /*Extras section styles */
 .extras_heading{
     width: 92%;
@@ -360,7 +423,7 @@ body{
 
 /*Wide beanie banner styles*/
 .extras_banner{
-    width: 92%;
+    width: 61%;
     max-width: 75rem;
     margin: 0 auto 2rem;
     position: relative;
@@ -408,4 +471,475 @@ body{
 .banner_button:hover{
     background-color: var(--terracotta);
     color: var(--white);
+}
+
+/* Page 3 Story section styles */
+.story_background{
+    background-color: var(--background);
+    height: 52rem;
+}
+
+.story_background img{
+    display: block;
+    float: left;
+    height: 100%;
+    width: 40%;
+    object-fit: cover;
+}
+
+.story_text{
+    float: left;
+    width: 60%;
+    padding: 6rem 4rem;
+    color: var(--main_color);
+ }
+
+.story_background h1{
+    text-align: left;
+    font-size: 2.5rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin: 2rem auto 1rem;
+    color: var(--main_color);
+}
+
+.story_background p{
+    font-size: 1rem;
+    line-height: 1.5;
+    margin-bottom: 1rem;
+}
+
+.author_button{
+    position: static;
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    background-color: var(--terracotta);
+    color: var(--white);
+    border-radius: var(--corner_radius);
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.author_button:hover{
+    background-color: var(--main_color);
+    color: var(--white);
+}
+
+
+/* No Signal philosophy section styles */
+.philosophy{
+    width: 84%;
+    max-width: 65rem;
+    margin: 3rem auto;
+    color: var(--main_color);
+}
+
+.philosophy h2{
+    font-size: clamp(1.5rem, 3vw, 2.5rem);
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 0.5rem;
+}
+
+.philosophy p{
+    text-align: center;
+    margin-bottom: 1.5rem;
+    font-size: 1rem;
+}
+
+/* Philosophy main box */
+.philosophy_box{
+    background-color: var(--background);
+    border-radius: var(--corner_radius);
+    padding: 2rem 3rem;
+}
+
+/* Ordered list */
+.philosophy_list{
+    list-style-type: decimal;
+    padding-left: 1.5rem;
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.philosophy_list h3{
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+}
+
+/* First level bullet points */
+.disc_list{
+    list-style-type: disc;
+    padding-left: 1.5rem;
+    margin-bottom: 1.5rem;
+    padding-bottom: 1.5rem;
+    border-bottom: var(--all_box_border);
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.8;
+}
+
+/* Second level bullet points */
+.circle_list{
+    list-style-type: circle;
+    padding-left: 2rem;
+    margin: 0.5rem 0;
+}
+
+/* Last section */
+.philosophy_list li:last-child .disc_list{
+    border-bottom: none;
+    margin-bottom: 0;
+    padding-bottom: 0;
+}
+
+/* Page 4 Contact section styles */
+/* Contact Hero styles */
+.contact_background{
+    height: 18rem;
+}
+
+.contact_background img{
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.contact_text {
+    position: absolute;
+    top: 35%;
+    right: 5%;
+    width: 40%;
+    text-align: right;
+    color: var(--white);
+}
+
+.contact_text h1{
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.1;
+}
+
+.contact_text p{
+    font-size: 1.125rem;
+    margin-bottom: 0.5rem;
+}
+
+/* FAQ section styles */
+.faq{
+    width: 70%;
+    max-width: 55rem;
+    margin: 3rem auto;
+    color: var(--main_color);
+}
+
+.faq h2{
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 1rem;
+}
+
+.faq p{
+    text-align: center;
+    font-size: 1rem;
+    margin-bottom: 1.5rem;
+}
+
+.faq_box{
+    background-color: var(--background);
+    border-radius: var(--corner_radius);
+    padding: 1.5rem 2rem;
+    margin-bottom: 0.75rem;
+}
+
+.faq_box h3{
+    font-size: 1.25rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+}
+
+.faq_box p{
+    text-align: left;
+    margin-bottom: 0;
+}
+
+/* Customer reviews section styles */
+.reviews{
+    width: 92%;
+    max-width: 75rem;
+    margin: 3rem auto;
+    overflow: auto;
+    color: var(--main_color);
+}
+
+.reviews h2{
+    font-size: 2rem;
+    text-align: center;
+    font-weight: 700;
+    margin-bottom: 2rem;
+}
+
+
+/* Review cards styles */
+.review_card{
+    float: left;
+    width: 24.25%;
+    height: 28rem;
+    margin-right: 1%;
+    background-color: var(--background);
+    border-radius: var(--corner_radius);
+    padding: 1rem;
+}
+
+.review_card:last-child{
+    margin-right: 0;
+}
+
+/* Customer avatar styles */
+.review_card img{
+    display: block;
+    width: 100%;
+    border-radius: var(--corner_radius);
+    margin-bottom: 1rem;
+}
+
+/* Review text styles */
+.review_text{
+    text-align: center;
+    width: 85%;
+    padding-left: 0.75rem;
+    color: var(--main_color);
+}
+
+.review_text h3{
+    font-size: 1rem;
+    font-weight: 700;
+    margin-bottom: 0.25rem;
+}
+
+.review_text p{
+    font-size: 1rem;
+    line-height: 1.5;
+}
+
+.review_stars{
+    color: var(--terracotta);
+    margin-bottom: 0.5rem;
+}
+
+.external_links{
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.instagram,
+.maps{
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: var(--corner_radius);
+    font-family: "DM Sans", Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0.25rem;
+    text-decoration: none;
+}
+
+.instagram, .maps{
+    background-color: var(--terracotta);
+    color: var(--white);
+}
+
+.instagram:hover, .maps:hover{
+    background-color: var(--main_color);
+    color: var(--white);
+}
+
+/* Page 5 Order Form styles */
+/* Form heading */
+.form_heading{
+    width: 92%;
+    max-width: 75rem;
+    margin: 3rem auto 2rem;
+    text-align: center;
+    color: var(--main_color);
+}
+
+.form_heading h1{
+    font-size: clamp(2rem, 4vw, 3rem);
+    font-weight: 700;
+    margin-bottom: 0.5rem;
+}
+
+/* Main form container */
+.order_form{
+    width: 80%;
+    max-width: 65rem;
+    margin: 0 auto;
+    color: var(--main_color);
+}
+
+/* Form blocks */
+.form_box{
+    background-color: var(--background);
+    border: none;
+    border-radius: var(--corner_radius);
+    padding: 1.5rem;
+    margin-bottom: 0.5rem;
+}
+
+.form_box legend{
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: relative;
+    top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.form_box h3{
+    font-size: 1.125rem;
+    margin: 1rem 0;
+}
+
+.form_box p{
+    font-size: 0.9rem;
+    margin-top: 1rem;
+}
+
+/* Form rows and columns */
+.form_row{
+    overflow: auto;
+    margin-bottom: 1rem;
+}
+
+.form_column{
+    float: left;
+    width: 49%;
+    margin-right: 2%;
+}
+
+.form_column:last-child{
+    margin-right: 0;
+}
+
+.form_column label{
+    display: block;
+    font-weight: 600;
+    margin-bottom: 0.5rem;
+}
+
+/* Input fields */
+.form_input{
+    width: 100%;
+    padding: 0.8rem 1rem;
+    background-color: var(--white);
+    border: var(--all_box_border);
+    border-radius: 0.75rem;
+    font-family: "DM Sans", Helvetica, sans-serif;
+    font-size: 1rem;
+    color: var(--main_color);
+}
+
+.form_input:focus{
+    background-color: var(--background);
+}
+
+.product_options{
+    line-height: 2;
+    margin-bottom: 1rem;
+}
+
+.color_options{
+    margin-bottom: 1.5rem;
+}
+
+.color_options label{
+    margin-right: 1rem;
+}
+
+/* Delivery details */
+.delivery_options{
+    margin-bottom: 1.5rem;
+}
+
+.delivery_options label{
+    margin-right: 1.5rem;
+}
+
+.order_form textarea{
+    display: block;
+    margin: 0.5rem 0 1rem;
+}
+
+/* Summary */
+.order_summary{
+    background-color: var(--main_color);
+    color: var(--white);
+    border: none;
+    border-radius: var(--corner_radius);
+    padding: 2rem;
+    margin-bottom: 2rem;
+}
+
+.order_summary legend{
+    color: var(--white);
+    font-size: 1.5rem;
+    font-weight: 700;
+    position: relative;
+    top: 2rem;
+    margin-bottom: 0.5rem;
+}
+
+.price_list{
+    line-height: 2;
+    margin-bottom: 1.5rem;
+}
+
+.order_confirmation{
+    border-top: 1px solid var(--border_color);
+    padding-top: 1.5rem;
+    margin-bottom: 1.5rem;
+}
+
+.order_summary p{
+    font-size: 1rem;
+    text-align: left;
+}
+
+/* Form buttons */
+.form_buttons{
+    text-align: center;
+    margin: 1.5rem 0;
+}
+
+.reset_button,
+.submit_button{
+    display: inline-block;
+    padding: 0.8rem 1.5rem;
+    border: none;
+    border-radius: var(--corner_radius);
+    font-family: "DM Sans", Helvetica, sans-serif;
+    font-size: 1rem;
+    font-weight: 700;
+    margin: 0.25rem;
+}
+
+.reset_button{
+    background-color: var(--white);
+    color: var(--main_color);
+}
+
+.submit_button{
+    background-color: var(--terracotta);
+    color: var(--white);
+}
+
+.reset_button:hover{
+    background-color: var(--terracotta);
+    color: var(--white);
+}
+
+.submit_button:hover{
+    background-color: var(--white);
+    color: var(--main_color);
 }

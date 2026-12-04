@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <title>No Signal / Order Form</title>
+    <meta charset='utf-8'>
+    <link rel="stylesheet" href="CSS/styles.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Instrument+Serif:ital@0;1&display=swap" rel="stylesheet">
+  </head>
+
+    <body id="top">
+      <header class="header">
+        <a class="nosignal" href="index.html">NO SIGNAL.</a>
+        <nav class="navigation">
+          <ul>
+          <li><a href="product.html">Product</a></li>
+          <li><a href="story.html">Story</a></li>
+          <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </nav>
+      </header>
+
+      <main>
+        <section class="form_heading">
+            <h1>MAKE IT YOURS.</h1>
+            <p>Good things begin with a simple choice.</p>
+        </section>
+
+        <form class="order_form" action="mailto:andrejfedotov01@gmail.com" method="post" enctype="text/plain">
+          <fieldset class="form_box">
+          <legend>01. YOUR DETAILS</legend>
+            <div class="form_row">
+              <div class="form_column">
+                <label for="first_name">First name</label>
+                <input class="form_input" type="text" id="first_name" name="First name" required>
+              </div>
+
+              <div class="form_column">
+                <label for="last_name">Last name</label>
+                <input class="form_input"  type="text" id="last_name" name="Last name" required>
+              </div>
+            </div>
+
+            <div class="form_row">
+              <div class="form_column">
+                <label for="email">Email address</label>
+                <input class="form_input" type="email" id="email" name="Email" required>
+              </div>
+
+              <div class="form_column">
+                <label for="phone">Phone number</label>
+                <input class="form_input" type="tel" id="phone" name="Phone">
+              </div>
+            </div>
+          </fieldset>
+
+          <fieldset class="form_box">
+            <legend>02. CHOOSE YOUR PRODUCT</legend>
+              <div class="product_options">
+                <input type="radio" id="notebook" name="Product" value="Notebook" checked>
+                <label for="notebook">Notebook - €99</label>
+                <br>
+                <input type="radio" id="cardholder" name="Product" value="Slim Card Holder">
+                <label for="cardholder">Slim Card Holder - €39</label>
+                <br>
+                <input type="radio" id="wallet" name="Product" value="Everyday Wallet">
+                <label for="wallet">Everyday Wallet - €59</label>
+                <br>
+                <input type="radio" id="beanie" name="Product" value="Beanie">
+                <label for="beanie">Beanie - €29</label>
+              </div>
+
+                <h3>Choose your colour</h3>
+
+                <div class="color_options">
+                  <input type="radio" id="green" name="Colour" value="Forest Green" checked>
+                  <label for="green">Forest Green</label>
+                  <input type="radio" id="navy" name="Colour" value="Deep Navy">
+                  <label for="navy">Deep Navy</label>
+                  <input type="radio" id="terracotta" name="Colour" value="Terracotta">
+                  <label for="terracotta">Terracotta</label>
+                </div>
+
+                <div class="form_row">
+                  <div class="form_column">
+                    <label for="binding">Binding</label>
+                    <select class="form_input" id="binding" name="Binding">
+                    <option value="Elastic Band">Elastic Band</option>
+                    <option value="Antique Brass Ring">Antique Brass Ring</option>
+                    <option value="Not applicable">Not applicable</option>
+                    </select>
+                  </div>
+
+                  <div class="form_column">
+                    <label for="quantity">Quantity</label>
+                    <select class="form_input" id="quantity" name="Quantity">
+                      <option value="1">1</option>
+                      <option value="2">2</option>
+                      <option value="3">3</option>
+                      <option value="4">4</option>
+                      <option value="5">5</option>
+                    </select>
+                  </div>
+                </div>
+
+                <p>For accessories, select Not applicable under Binding.</p>
+            </fieldset>
+
+            <fieldset class="form_box">
+                <legend>03. DELIVERY DETAILS</legend>
+                  <div class="delivery_options">
+
+                    <input type="radio" id="delivery" name="Delivery" value="Standard delivery" checked>
+                    <label for="delivery">Standard delivery</label>
+                    <input type="radio" id="collection" name="Delivery" value="Collection in Kerry">
+                    <label for="collection">Collection in Kerry</label>
+                  </div>
+
+                  <label for="address">Delivery address</label>
+                    <textarea class="form_input" id="address" name="Address" rows="2"></textarea>
+                    <div class="form_row">
+                      <div class="form_column">
+                        <label for="city">Town / City</label>
+                        <input class="form_input" type="text" id="city" name="City">
+                      </div>
+
+                      <div class="form_column">
+                        <label for="eircode">Eircode</label>
+                        <input class="form_input" type="text" id="eircode" name="Eircode">
+                      </div>
+                    </div>
+            </fieldset>
+
+            <fieldset class="order_summary">
+                <legend>04. ORDER SUMMARY</legend>
+                  <div class="price_list">
+                    <p>Notebook - €99</p>
+                    <p>Slim Card Holder - €39</p>
+                    <p>Everyday Wallet - €59</p>
+                    <p>Beanie - €29</p>
+                  </div>
+
+                  <div class="order_confirmation">
+                    <input type="checkbox" id="confirm" name="Confirmed" value="Yes" required>
+                    <label for="confirm">I confirm that my order details are correct.</label>
+                  </div>
+
+                  <div class="form_buttons">
+                    <input class="reset_button" type="reset" value="Reset Form">
+                    <input class="submit_button" type="submit" value="Send Order">
+                  </div>
+
+            </fieldset>
+        </form>
+    </main>
+
+    <a class="back_to_top" href="#top">Back to Top</a>
+
+</body>
+</html>
